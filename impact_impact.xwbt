@@ -1,0 +1,8 @@
+INTSTYLE=impact
+INFILE=/workspace/impact.xsl
+OUTFILE=/workspace/impact.xsl
+FAMILY=None
+PART=None
+WORKINGDIR=/workspace
+LICENSE=iMPACT
+USER_INFO=iMPACT

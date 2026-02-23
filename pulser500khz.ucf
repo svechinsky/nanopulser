@@ -1,0 +1,28 @@
+# pulser500khz.ucf - XC9572XL-5-VQ44 on MD1822DB3
+
+# Clock
+NET "clk"       LOC = "P43";
+NET "clk"       TNM_NET = "clk";
+TIMESPEC "TS_clk" = PERIOD "clk" 25 ns HIGH 50%;
+
+# External trigger (unused)
+NET "EXTRG"     LOC = "P39";
+
+# Buttons (active-low, RC debounced on board)
+NET "btn_wave"  LOC = "P2";
+NET "btn_freq"  LOC = "P3";
+NET "btn_ena"   LOC = "P6";
+
+# MD1822 H-bridge drive
+NET "INA"       LOC = "P19";
+NET "INB"       LOC = "P20";
+NET "INC"       LOC = "P22";
+NET "IND"       LOC = "P18";
+NET "PE"        LOC = "P21";
+
+# LEDs (active-high)
+NET "LED1"      LOC = "P32";
+NET "LED2"      LOC = "P31";
+NET "LED3"      LOC = "P30";
+NET "LED_ENA"   LOC = "P28";
+NET "LED_PWR"   LOC = "P29";

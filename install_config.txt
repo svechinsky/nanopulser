@@ -1,0 +1,16 @@
+################################################################################
+# Xilinx ISE 14.7 Batch Install Configuration — ISE WebPACK
+################################################################################
+
+destination_dir=/opt/Xilinx
+
+copy_preferences=N
+use_multiple_cores=Y
+
+application=Acquire or Manage a License Key::0
+
+package=ISE WebPACK::1
+application=setupEnv.sh::1
+application=Install Linux System Generator Info XML::0
+application=Ensure Linux System Generator Symlinks::0
+application=Install Cable Drivers::1
